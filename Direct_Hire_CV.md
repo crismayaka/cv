@@ -9,13 +9,13 @@ United States · linkedin.com/in/krismayaka · x.com/krismayaka · github.com/cr
 
 ## Professional Summary
 
-Solo founder and technology executive with 30+ years across enterprise software, fintech, healthcare, SaaS, and marketplaces. Currently shipping **HuntLoop** — an escrow-protected marketplace for western big-game landowner tags (CO/NM/NV/UT) — at 5–10× traditional solo velocity via agent-first architecture and living LLM knowledge bases. Track record includes scaling luxury RV retail to 65+ units/month ($340k–$1M+ per unit) over 10 years, multiple 8-figure revenue-impact launches, and GTM systems that supported hundreds of portfolio companies and Global 2000 / government clients.
+Solo founder and technology executive with 30+ years across enterprise software, fintech, healthcare, SaaS, and marketplaces. Currently shipping **HuntLoop** — an escrow-protected marketplace for western big-game landowner tags (CO/NM/NV/UT) — at 5–10× traditional solo velocity via agent-first architecture and living LLM knowledge bases. Track record includes scaling luxury RV retail to 65+ units/month ($340k–$1M+ per unit) over 10 years, multiple 8-figure revenue-impact launches, and GTM systems that supported more than 250 portfolio companies and large enterprises / government clients.
 
 ## Core Competencies
 
 - **AI-Native Systems:** agent-first design · multi-agent orchestration · living LLM knowledge bases · Universal Handoff Protocols · domain-grounded reasoning · compliance-by-design AI
 - **Product (0→1):** two-sided marketplaces · regulated verticals (outdoor tags, luxury RV) · full-cycle discovery→launch · design-quality pipelines · escrow & trust systems
-- **Revenue & GTM:** revenue-org design · field sales playbooks · Fortune 500 / Global 2000 / government motions · unit economics · high-ASP sales systems
+- **Revenue & GTM:** revenue-org design · field sales playbooks · Fortune 500 / large enterprises / government motions · unit economics · high-ASP sales systems
 - **Leadership:** end-to-end ownership · hiring systems · stakeholder management · solo → scaled delivery · cross-functional GTM
 
 ## Professional Experience
@@ -36,8 +36,8 @@ Solo founder and technology executive with 30+ years across enterprise software,
 ### Director of Digital Transformation — Forrester Research
 *2014 – 2019 · forrester.com*
 
-- Built Forrester's market-development and GTM network that enabled **[200–400]+ portfolio companies** to scale digital business and strategy practices over a **5-year** tenure (firm served ~2,300–2,850 total clients in the late period of this role).
-- Designed and ran an executive briefing program delivering **[~40–80] briefings/year** for Global 2000 and government agencies, converting research into actionable C-suite digital transformation roadmaps during the high-growth phase of the digital transformation market.
+- Built Forrester's market-development and GTM network that enabled **more than 250 portfolio companies** to scale digital business and strategy practices over a **5-year** tenure (firm served ~2,300–2,850 total clients in the late period of this role).
+- Designed and ran an executive briefing program delivering **50+ briefings/year** for large enterprises and government agencies, converting research into actionable C-suite digital transformation roadmaps during the high-growth phase of the digital transformation market.
 - Influenced a **[~5–15]-person** cross-functional effort that supported GTM and briefing outcomes tied to the firm's research + advisory engine (Forrester client retention typically ~70–75% and dollar retention ~88–90% in this era).
 
 ### Earlier Career — Software Engineer → Senior Product Manager / Director
