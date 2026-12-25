@@ -9,7 +9,7 @@ United States · linkedin.com/in/krismayaka · x.com/krismayaka · github.com/cr
 
 ## Professional Summary
 
-Solo founder and technology executive with 30+ years across enterprise software, fintech, healthcare, SaaS, and marketplaces. Currently shipping **HuntLoop** — an escrow-protected marketplace for western big-game landowner tags (CO/NM/NV/UT) — at 5–10× traditional solo velocity via agent-first architecture and living LLM knowledge bases. Track record includes scaling luxury RV retail to 65+ units/month ($340k–$1M+ per unit) over 10 years, multiple 8-figure revenue-impact launches, and GTM systems that supported more than 250 portfolio companies and large enterprises / government clients.
+Solo founder and technology executive with 30+ years across enterprise software, fintech, healthcare, SaaS, and marketplaces. Currently shipping **HuntLoop** — an escrow-protected marketplace for western big-game landowner tags (CO/NM/NV/UT) — at 5–10× traditional solo velocity via agent-first architecture and living LLM knowledge bases. Track record includes scaling luxury RV retail to 65+ units/month ($340k–$1M+ per unit) over 10 years, multiple 8-figure revenue-impact launches, and GTM systems that supported more than 250 portfolio companies and large enterprises / government clients. Runs a four-product studio on **Leverage OS**, an agent-first operating system he built — a decision register with **35 decisions, 0 overdue** and an evidence gate that keeps an unprovable claim off a public surface.
 
 ## Core Competencies
 
@@ -19,6 +19,15 @@ Solo founder and technology executive with 30+ years across enterprise software,
 - **Leadership:** end-to-end ownership · hiring systems · stakeholder management · solo → scaled delivery · cross-functional GTM
 
 ## Professional Experience
+
+### Founder & Systems Architect — Mulestudios · Leverage OS
+*2025 – Present · Solo build*
+
+- **Designed and operate Leverage OS** — an agent-first operating system (a living knowledge vault, read-only detectors, and a daily/weekly ritual cadence) that runs a four-product studio as one operator. **9 consecutive weekly cycles** completed, each frozen and stamped.
+- **Instituted a decision register:** **35 dated decision records, 0 past due.** Every structural call carries an owner and a clock; stalled decisions get a written **default-if-silent** outcome instead of drifting.
+- **Built the verification layer** — read-only detectors that flag schedule slip, capacity vs. observed output, and naming/structure drift; each is **control-tested**, so a clean run means something.
+- **Shipped four products on the same system:** an escrow-protected outdoor marketplace (**11 migrations · 11 row-level-security policies · 36 policies across 14 functions · 62/62 unit tests · 29/29 live-schema checks**), an agency site live on **5 routes**, a product site with a **measured** accessibility floor (**5.21:1 light / 9.94:1 dark**, WCAG AA, test-locked), and a deployed marketplace with a seeded database.
+- **Established a stakeholder proof pipeline:** an evidence-tiered claim gate (`citable` · `internally-sourced` · `not-provable`) — a public claim graduates only on a **machine-measured or client-confirmed outcome**.
 
 ### Founder & Lead Builder — HuntLoop (Outdoor Marketplace)
 *2024 – Present · Solo build*
@@ -51,7 +60,7 @@ Solo founder and technology executive with 30+ years across enterprise software,
 - **Mulestudios** (founded 2009, formerly MKTx™) — Personal product-and-intelligence studio spanning outdoor, fintech, and retail; Wheelhouse method (Brief → Canvas → Strategy); 4-lane revenue model; public platform (Next.js + Tailwind) and Client Portal in progress.
 - **Landowner Tags** — Outdoor marketplace MVP and supply-side facilitator network (agency client; private).
 - **PromptOS / Omniroute** — AI model-and-tool routing spine that enables multi-agent velocity.
-- **Leverage OS + living LLM KBs** — PKM operating system and continuously updated multi-sector domain intelligence.
+- **Leverage OS** — an agent-first operating system that runs a product studio solo: living LLM knowledge bases, a decision register, control-tested detectors, and evidence-tiered claims. **9 consecutive operating cycles · 35 decisions, 0 overdue · 4 products shipped.**
 - **Design Quality Flow** — Generate → gate → ship pipeline that holds design quality without sacrificing speed.
 
 ## Key Achievements
